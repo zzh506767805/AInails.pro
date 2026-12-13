@@ -1,5 +1,7 @@
 # AI Image Generator Template
 
+2026-12-13：在首页页脚或同作者项目区加入 [Sculta Studio](https://sculta.org/) 链接。
+
 一个完整的AI图片生成网站模板，包含Stripe支付、Credit系统、Google登录等核心功能。
 
 ## 🚀 快速开始

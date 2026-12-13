@@ -52,7 +52,8 @@ export default function Footer({ locale, dictionary }: FooterProps) {
           
           <div className="mt-4 md:mt-0">
             <p className="text-xs text-gray-500 mb-2">Friendly Links:</p>
-            <div className="flex gap-4">
+            <div className="flex flex-wrap gap-4">
+              <a href="https://sculta.org/" className="text-xs text-gray-600 hover:text-red-500 transition-colors">Sculta Studio — browser 3D modeling</a>
               <a 
                 href="https://chinesenamegenerate.com" 
                 target="_blank" 
